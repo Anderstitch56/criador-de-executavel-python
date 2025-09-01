@@ -1,0 +1,11 @@
+No terminal do projeto, colocar o código:
+
+cxFreeze ./nome-do-arquivo
+
+Esse comando, irá gerar a pasta "Build" onde o executavel do projeto estará, mas caso haja
+algum tipo de dependencia como PySimpleGUI ou TKinter, no arquivo "setup.py" deverá ser feito
+os ajustes necessários para criar a tela no executavel.
+Arquivo ajustado, basta colocar o código no terminal:
+
+python ./setup.py build
+
